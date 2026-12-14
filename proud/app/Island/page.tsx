@@ -8,6 +8,8 @@ export default function Island() {
     // text that says Hey my name is Alexander Cheda
     // but I go by my last name Chdea 
     // picture of me to the right 
+    
+
 
     return <div className="bg-[url('/islandpic.jpg')] bg-cover bg-center min-h-screen">
         <Image src={me} alt="Alex Cheda" />

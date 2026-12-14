@@ -2,10 +2,10 @@
 import Image from "next/image";
 import me from "@/app/assets/Screenshot 2025-02-25 202230.png"
 import { useState } from "react";
-
+import styles from "./mobil.module.css";
 
 export default function Mobile() {
-    let [toggle , Settoggle] = useState<string | null>(null);
+    let [toggle , Settoggle] = useState<string | null>("AboutMe");
 
     // text that says Hey my name is Alexander Cheda
     // but I go by my last name Chdea 
@@ -16,6 +16,9 @@ export default function Mobile() {
         <Image src={me} alt="Alex Cheda" />
         <h1> Hi my name is Cheda and I'm always learning something new</h1>
 
+        {/* 
+        About me section
+        */}
         <div>
             
             <button className="bg-indigo-900 p-6 rounded-2xl"  onClick={() => Settoggle("AboutMe")}>
@@ -58,8 +61,31 @@ export default function Mobile() {
                 </div>
             )}
 
+            
+            </div>
+
+  
+        </div>
+
+        {/* 
+            This ends the about me section 
+        */}
+
+
+        <div>
+            <h1>My journey has already been long, and it has not been easy</h1>
+             {/* 
+
+             */}
+             <div className={styles.squareSkill}>
+            <h1></h1>
+                        
+            <h2></h2>
+
 
             </div>
         </div>
+
+
     </div>
 }
